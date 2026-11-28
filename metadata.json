@@ -1,0 +1,6 @@
+{
+  "name": "AwaazSetu",
+  "description": "AI voice civic bridge and municipal grievance platform connecting citizens in Gujarati, Hindi, and English with municipal ward engineering dispatch.",
+  "requestFramePermissions": ["microphone", "geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
